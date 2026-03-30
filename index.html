@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Задачи со встречи 30.03.2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #f5f5f5; color: #333; padding: 20px; }
+  .container { max-width: 960px; margin: 0 auto; }
+  h1 { font-size: 22px; margin-bottom: 6px; color: #1a1a2e; }
+  .meta { color: #888; font-size: 13px; margin-bottom: 24px; }
+  .section { background: #fff; border-radius: 10px; padding: 20px 24px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+  .section-title { font-size: 16px; font-weight: 700; color: #1a1a2e; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+  .badge { display: inline-block; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 4px; color: #fff; }
+  .badge-vasy { background: #e74c3c; }
+  .badge-sasha { background: #3498db; }
+  .badge-alina { background: #9b59b6; }
+  .badge-adriana { background: #e67e22; }
+  .badge-team { background: #2ecc71; }
+  .badge-urgent { background: #c0392b; }
+  .badge-high { background: #e67e22; }
+  .badge-normal { background: #7f8c8d; }
+  .task { padding: 12px 0; border-bottom: 1px solid #f0f0f0; }
+  .task:last-child { border-bottom: none; }
+  .task-header { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+  .task-title { font-weight: 600; font-size: 14px; }
+  .task-desc { font-size: 13px; color: #555; line-height: 1.6; margin-left: 0; }
+  .task-desc ul { margin: 4px 0 4px 20px; }
+  .task-desc li { margin-bottom: 3px; }
+  .timestamp { font-size: 11px; color: #aaa; font-family: monospace; }
+  .problem { background: #fff3cd; border-left: 3px solid #ffc107; padding: 8px 12px; border-radius: 4px; margin: 6px 0; font-size: 13px; }
+  .problem-title { font-weight: 600; color: #856404; margin-bottom: 4px; }
+  .key-point { background: #f8d7da; border-left: 3px solid #dc3545; padding: 8px 12px; border-radius: 4px; margin: 6px 0; font-size: 13px; }
+  .key-point-title { font-weight: 600; color: #721c24; margin-bottom: 4px; }
+  .summary-box { background: #e8f4fd; border-radius: 8px; padding: 16px 20px; margin-bottom: 20px; }
+  .summary-box h2 { font-size: 15px; color: #1565c0; margin-bottom: 8px; }
+  .summary-box ul { margin-left: 20px; font-size: 13px; line-height: 1.8; }
+  .deadline { font-size: 12px; color: #e74c3c; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Встреча 30.03.2026 - разбор задач и статусов</h1>
+<div class="meta">Длительность: ~24 мин | Участники: руководитель (Гео), Вася (менеджер), Саша (бэкенд-разработчик), Адриана (аналитик)</div>
+
+<div class="summary-box">
+  <h2>Ключевые выводы</h2>
+  <ul>
+    <li>Вася создает задачи с помощью нейросети, но <b>не проверяет результат</b> - в задачах отсутствуют бизнес-цели, лишние элементы (кнопки), нет связных задач на дизайн</li>
+    <li>Задачи нужно <b>детализировать и самостоятельно верифицировать</b> перед созвоном - задать себе те вопросы, которые задаст руководитель</li>
+    <li><b>Завтра (31.03)</b> повторный созвон для проверки доработанных задач</li>
+    <li>Все коммуникации с партнерами - <b>в чатах, не в ЛС</b>; ЛС только для напоминаний</li>
+    <li>Backlog: много пустых колонок, страница интеграции в плохом состоянии</li>
+  </ul>
+</div>
+
+<!-- ЗАДАЧА 1 -->
+<div class="section">
+  <div class="section-title">1. SMS-возврат клиента + револьвер (задача 3073)</div>
+  <div class="task">
+    <div class="task-header">
+      <span class="badge badge-vasy">Вася</span>
+      <span class="badge badge-urgent">СРОЧНО</span>
+      <span class="timestamp">00:01-01:30</span>
+    </div>
+    <div class="task-desc">
+      <div class="problem">
+        <div class="problem-title">Проблема</div>
+        Шаблоны SMS отправлены на регистрацию бездумно. Не предусмотрен главный сценарий: когда пользователю отказали в ОнКликМани/ДеньгиСразу, SMS должна предлагать вернуться на витрину с другими предложениями. Этого нет ни в одном шаблоне.
+      </div>
+      <b>Что нужно сделать:</b>
+      <ul>
+        <li>Разделить задачу на 3 подзадачи (это обсуждалось на прошлом созвоне)</li>
+        <li>Детализировать каждую подзадачу с бизнес-целью</li>
+        <li>SMS должна содержать: суть отказа + сообщение что есть другие предложения + ссылка на личный кабинет</li>
+        <li>Провести самостоятельную верификацию - задать себе те же вопросы, которые задает руководитель</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ЗАДАЧА 2 -->
+<div class="section">
+  <div class="section-title">2. Сохранение анкеты / открытие витрины по ранее заполненным заявкам</div>
+  <div class="task">
+    <div class="task-header">
+      <span class="badge badge-vasy">Вася</span>
+      <span class="badge badge-sasha">Саша</span>
+      <span class="badge badge-high">ВЫСОКИЙ</span>
+      <span class="timestamp">01:30-03:40</span>
+    </div>
+    <div class="task-desc">
+      <b>Бизнес-цель:</b> Без сохранения анкеты SMS-возврат теряет смысл - клиент переходит по ссылке и видит пустую форму, которую уже заполнял.
+      <br><br>
+      <b>Логика:</b>
+      <ul>
+        <li>Пользователь заходит на сайт партнера, заполняет анкету (имя, телефон), видит витрину</li>
+        <li>Если не взял займ - по триггерам отправляется SMS</li>
+        <li>При переходе по ссылке система распознает пользователя по ID</li>
+        <li>Витрина открывается сразу с офферами, без повторного заполнения</li>
+      </ul>
+      <b>Что нужно:</b>
+      <ul>
+        <li>На уровне системы должен быть ID пользователя, привязанный к телефону/имени</li>
+        <li>Вася и Саша обсуждают технические детали</li>
+        <li>Определить, нужен ли технический анализ</li>
+      </ul>
+      <div class="key-point">
+        <div class="key-point-title">Саша подтвердил</div>
+        Описание понятно, дополнительная детализация не нужна. Технические детали обсудят с Васей.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ЗАДАЧА 3 -->
+<div class="section">
+  <div class="section-title">3. Новый вид реферальной витрины - баннер (информационный заголовок)</div>
+  <div class="task">
+    <div class="task-header">
+      <span class="badge badge-vasy">Вася</span>
+      <span class="badge badge-alina">Алина</span>
+      <span class="badge badge-high">ВЫСОКИЙ</span>
+      <span class="timestamp">03:52-09:35</span>
+    </div>
+    <div class="task-desc">
+      <div class="problem">
+        <div class="problem-title">Проблемы в описании задачи (сгенерировано нейросетью без проверки)</div>
+        <ul>
+          <li>В заголовке и описании указана "кнопка" - кнопки быть не должно</li>
+          <li>Нет бизнес-цели (зачем нужен баннер)</li>
+          <li>Нет информации о текущем состоянии витрины</li>
+          <li>Нет связанной задачи на дизайн для Алины</li>
+          <li>Не согласован текст для баннера</li>
+        </ul>
+      </div>
+      <b>Что баннер собой представляет:</b>
+      <ul>
+        <li>Информационный заголовок (НЕ кликабельная кнопка)</li>
+        <li>Стиль как у МТС - светлые тона, без черного цвета, красивая графика (рублики, телефончик)</li>
+        <li>Универсальный - подстраивается под цвета каждого партнера через конфиг</li>
+        <li>Корректное отображение на мобильных устройствах</li>
+        <li>Альтернатива баннеру для API-решений - выбирается один из двух вариантов (в API-баннере есть кнопка, в этом - нет)</li>
+      </ul>
+      <b>Что нужно сделать Васе:</b>
+      <ul>
+        <li>Посмотреть конкурентов - как выглядят подобные баннеры</li>
+        <li>Придумать текст для баннера (направление: "лучшие предложения, подобранные для вас", "рекомендуем выбирать не менее трех предложений")</li>
+        <li>Согласовать текст с руководителем</li>
+        <li>Только после согласования - создать задачу на дизайн для Алины</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ЗАДАЧА 4 -->
+<div class="section">
+  <div class="section-title">4. Аналитика по Локо Банку (интеграция)</div>
+  <div class="task">
+    <div class="task-header">
+      <span class="badge badge-adriana">Адриана</span>
+      <span class="badge badge-vasy">Вася</span>
+      <span class="badge badge-normal">В РАБОТЕ</span>
+      <span class="timestamp">10:59-17:07</span>
+    </div>
+    <div class="task-desc">
+      <div class="problem">
+        <div class="problem-title">Ошибка в понимании процесса</div>
+        Вася считал, что 1 апреля задача будет готова к разработке. На самом деле: цель аналитики - согласовать предварительную схему с Локо, а не начать разработку. Разработка пойдет не раньше июня.
+      </div>
+      <b>Текущий статус:</b>
+      <ul>
+        <li>Адриана ждет ответов от Локо по нескольким вопросам</li>
+        <li>Локо не могут выполнить некоторые пункты схемы - нужно обсуждать с FinBridge</li>
+        <li>Нужен ответ от FinBridge по скорингу (Илья пушит)</li>
+        <li>Встреча 1 апреля - <b>НЕ актуальна</b>, пока Адриана не получит все ответы</li>
+      </ul>
+      <b>Правильный процесс:</b>
+      <ol>
+        <li>Адриана получает ответы от Локо</li>
+        <li>Уточнения с FinBridge по пунктам, которые Локо не может выполнить</li>
+        <li>Финализация схемы</li>
+        <li>Переговоры с Локо по готовой схеме</li>
+        <li>Возможно еще 3-5 раундов переговоров</li>
+        <li>Только потом - разработка (ориентировочно июнь)</li>
+      </ol>
+      <div class="key-point">
+        <div class="key-point-title">Важно</div>
+        Не назначать встреч с партнерами без готовой схемы. Повторение ошибки пятницы: назначил встречу с Локо на понедельник, не имея материалов для обсуждения.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ЗАДАЧА 5 -->
+<div class="section">
+  <div class="section-title">5. Штрафы ГИБДД (из ДЕК) - запуск</div>
+  <div class="task">
+    <div class="task-header">
+      <span class="badge badge-vasy">Вася</span>
+      <span class="badge badge-normal">В РАБОТЕ</span>
+      <span class="timestamp">17:14-17:22</span>
+    </div>
+    <div class="task-desc">
+      <b>Срок:</b> <span class="deadline">3 апреля</span>
+      <br>
+      <b>Статус:</b> Пас-деку готов. Сегодня (30.03) направят дизайн после 12:00, далее партнер должен его утвердить. Лендинг готов.
+    </div>
+  </div>
+</div>
+
+<!-- ЗАДАЧА 6 -->
+<div class="section">
+  <div class="section-title">6. Прайда - коммуникация по лендингу и баннеру</div>
+  <div class="task">
+    <div class="task-header">
+      <span class="badge badge-vasy">Вася</span>
+      <span class="badge badge-urgent">СРОЧНО</span>
+      <span class="timestamp">17:42-18:13</span>
+    </div>
+    <div class="task-desc">
+      <div class="problem">
+        <div class="problem-title">Проблема</div>
+        В чате с Прайдой нет информации ни про лендинг, ни про баннер. Вася общался с Павлом в ЛС, а не в рабочем чате.
+      </div>
+      <b>Что нужно:</b>
+      <ul>
+        <li>Продублировать информацию о лендинге в рабочий чат</li>
+        <li>Если партнер не отвечает в чате - написать в ЛС: "Павел, я написал информацию в чате, посмотрите пожалуйста" + скрин</li>
+        <li>Попросить ответить именно в рабочем чате, а не в ЛС</li>
+      </ul>
+      <div class="key-point">
+        <div class="key-point-title">Правило</div>
+        Все коммуникации с клиентами - в чатах. ЛС используется только для напоминаний со ссылкой на чат.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ЗАДАЧА 7 -->
+<div class="section">
+  <div class="section-title">7. МТС Банк - запуск сегодня (30.03)</div>
+  <div class="task">
+    <div class="task-header">
+      <span class="badge badge-vasy">Вася</span>
+      <span class="badge badge-sasha">Саша</span>
+      <span class="badge badge-urgent">СРОЧНО - СЕГОДНЯ</span>
+      <span class="timestamp">18:33-19:43</span>
+    </div>
+    <div class="task-desc">
+      <b>Метят на:</b> <span class="deadline">30 марта (сегодня!)</span>
+      <br><br>
+      <b>Что нужно:</b>
+      <ul>
+        <li><b>Вася:</b> Написать МТС утром, спросить "все ли в силе" - использовать конкретное готовое сообщение из алгоритма запуска (Таблица 6), а не сокращенный текст</li>
+        <li><b>Саша:</b> Завести комиссию по МТС Банку - <b>ВЫСШИЙ ПРИОРИТЕТ на сегодня</b>. Комиссия не заведена, хотя запуск сегодня. Задачи на это не было - нужно создать</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ЗАДАЧА 8 -->
+<div class="section">
+  <div class="section-title">8. Backlog - заполнить пустые колонки</div>
+  <div class="task">
+    <div class="task-header">
+      <span class="badge badge-vasy">Вася</span>
+      <span class="badge badge-high">ВЫСОКИЙ</span>
+      <span class="timestamp">19:43-21:04</span>
+    </div>
+    <div class="task-desc">
+      <div class="problem">
+        <div class="problem-title">Проблемы</div>
+        <ul>
+          <li><b>Goodway и Toximania</b> - пустые колонки по внешнему и внутреннему статусу. Договоры на подписании, но не подписаны</li>
+          <li><b>Охватбизнес</b> - колонки полностью пустые</li>
+          <li><b>Хиппо, МТС</b> - работаем давно, но нет юридической информации в таблице</li>
+          <li><b>Страница интеграции</b> - в плохом состоянии: нет сроков завершения интеграций, выполненные задачи сверху а не снизу, структура отличается от остальных страниц</li>
+        </ul>
+      </div>
+      <b>Что нужно:</b>
+      <ul>
+        <li>Заполнить все пустые колонки (договорились что к сегодняшней встрече их не будет)</li>
+        <li>Добавить юридическую информацию по Хиппо и МТС</li>
+        <li>Детализировать интеграции: разбить на отдельные (прямая / реферальная), указать сроки, текущий этап</li>
+        <li>Привести страницу интеграции к единому виду (выполненные - внизу)</li>
+        <li>Открыть ссылку на аналитику процессов от руководителя - там четко прописано что куда добавлять</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ЗАДАЧА 9 -->
+<div class="section">
+  <div class="section-title">9. Пампаду - разобраться со статусом</div>
+  <div class="task">
+    <div class="task-header">
+      <span class="badge badge-vasy">Вася</span>
+      <span class="badge badge-high">ВЫСОКИЙ</span>
+      <span class="timestamp">21:39-22:15</span>
+    </div>
+    <div class="task-desc">
+      Тишина по Пампаду - никто не занимается. Интеграции не разбиты (есть прямая и реферальная - это две отдельные интеграции). Непонятно на каком этапе каждая. Нет задачи в бэклоге у Саши.
+      <br><br>
+      <b>Что нужно:</b>
+      <ul>
+        <li>Выяснить статус по Пампаду</li>
+        <li>Разбить на две интеграции (прямая + реферальная)</li>
+        <li>Указать текущий этап и сроки по каждой</li>
+        <li>Добавить задачи в бэклог Саши</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ЗАДАЧА 10 -->
+<div class="section">
+  <div class="section-title">10. Бэклог Саши - текущие задачи</div>
+  <div class="task">
+    <div class="task-header">
+      <span class="badge badge-sasha">Саша</span>
+      <span class="badge badge-normal">В РАБОТЕ</span>
+      <span class="timestamp">22:26-23:27</span>
+    </div>
+    <div class="task-desc">
+      <b>Статус:</b> Сроки актуальные, ничего дополнительно не закрывал с прошлого созвона.
+      <br><br>
+      <b>План:</b>
+      <ul>
+        <li>Сегодня-завтра закрыть 3 задачи со сроком 2 апреля</li>
+        <li>Параллельно работает над алгоритмом (занимался в пятницу)</li>
+        <li>После закрытия трех задач - продолжить алгоритм и отчет</li>
+        <li>Есть окно до 10 апреля - можно добавить еще ~3 задачи на следующую неделю</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ЗАДАЧА 11 -->
+<div class="section">
+  <div class="section-title">11. Нерезы - дизайн</div>
+  <div class="task">
+    <div class="task-header">
+      <span class="badge badge-vasy">Вася</span>
+      <span class="badge badge-alina">Алина</span>
+      <span class="badge badge-normal">В РАБОТЕ</span>
+      <span class="timestamp">23:54-24:07</span>
+    </div>
+    <div class="task-desc">
+      Вася написал Алине в пятницу по дизайну нерезов. Сегодня после 12:00 она должна отписать срок.
+    </div>
+  </div>
+</div>
+
+<!-- ЗАДАЧА 12 -->
+<div class="section">
+  <div class="section-title">12. Комиссия по Интересу</div>
+  <div class="task">
+    <div class="task-header">
+      <span class="badge badge-sasha">Саша</span>
+      <span class="badge badge-normal">В РАБОТЕ</span>
+      <span class="timestamp">24:07-24:27</span>
+    </div>
+    <div class="task-desc">
+      Комиссия заведена на 80%. Дополнительных действий не требуется - Саша доделает.
+    </div>
+  </div>
+</div>
+
+<!-- ЗАДАЧА 13 -->
+<div class="section">
+  <div class="section-title">13. Завтрашний созвон (31.03) - самоверификация задач</div>
+  <div class="task">
+    <div class="task-header">
+      <span class="badge badge-vasy">Вася</span>
+      <span class="badge badge-urgent">ОБЯЗАТЕЛЬНО</span>
+      <span class="timestamp">09:43-10:59</span>
+    </div>
+    <div class="task-desc">
+      <b>Что нужно до завтрашнего созвона:</b>
+      <ul>
+        <li>Провести <b>самостоятельную верификацию</b> каждой задачи - "встреча с самим собой"</li>
+        <li>По каждой задаче задать себе вопросы: какова бизнес-цель? Четко ли описано что нужно сделать? Есть ли все связанные задачи?</li>
+        <li>Если не можешь ответить на вопросы - доработать задачу ДО созвона</li>
+        <li>Если не хватает времени - написать в чат, предложить перенос и указать новое время</li>
+        <li>Вася сам ставит встречу и выбирает время</li>
+      </ul>
+      <div class="key-point">
+        <div class="key-point-title">Ключевое правило</div>
+        Нейросеть - это инструмент для монотонной работы. За ней ОБЯЗАТЕЛЬНО нужно проверять результат. Нельзя бездумно копировать и отправлять сгенерированный текст.
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+</body>
+</html>
